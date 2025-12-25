@@ -1,4 +1,4 @@
-# Plant-Disease-Recognition-System
+# AGRI-DETECT
 Plant Disease Recognition System
 
 # Model Setup Instructions
